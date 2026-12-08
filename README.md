@@ -85,6 +85,8 @@ pip install -r requirements.txt
 streamlit run app.py
 
 
+_____
+
 
 ## Test Results
 
@@ -94,6 +96,9 @@ Tested against **10 phishing samples** and **10 legitimate emails**.
 |---|---|
 | Phishing detected | **8/10 (80%)** |
 | False positives | **0/10 (0%)** |
+
+
+_____
 
 
 
