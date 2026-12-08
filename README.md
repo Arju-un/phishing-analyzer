@@ -133,6 +133,7 @@ Both misses scored exactly 30 — right at the Low Risk threshold:
 
 ## Project Structure
 
+```text
 phishing-analyzer/
 ├── app.py               # Streamlit web UI
 ├── analyzer.py          # Core parsing, checks, and scoring
@@ -141,6 +142,7 @@ phishing-analyzer/
 ├── screenshots/         # README screenshots
 └── README.md
 
+```
 
 ---
 
