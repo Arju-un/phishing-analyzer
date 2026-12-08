@@ -84,7 +84,6 @@ source venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 
-
 _____
 
 
@@ -97,9 +96,7 @@ Tested against **10 phishing samples** and **10 legitimate emails**.
 | Phishing detected | **8/10 (80%)** |
 | False positives | **0/10 (0%)** |
 
-
 _____
-
 
 
 ### Why 2 were missed
@@ -112,7 +109,6 @@ Both misses scored exactly 30 — right at the Low Risk threshold:
 **Trade-off:** Lowering the Low Risk threshold would catch both, but risks false positives on legitimate mail. I chose higher precision (0 false positives) over maximum recall (80% detection). In production, I'd tune against a larger labeled corpus.
 
 ---
-
 
 ## Known Limitations
 
@@ -135,7 +131,6 @@ Both misses scored exactly 30 — right at the Low Risk threshold:
 - Batch test runner (already prototyped in `auto_test.py`)
 
 
-
 ## Project Structure
 
 phishing-analyzer/
@@ -145,7 +140,6 @@ phishing-analyzer/
 ├── requirements.txt     # Python dependencies
 ├── screenshots/         # README screenshots
 └── README.md
-
 
 
 ---
