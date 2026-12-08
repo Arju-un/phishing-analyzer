@@ -6,6 +6,24 @@ Built as a cybersecurity portfolio project. Upload a suspicious email, get a sco
 
 ---
 
+## Screenshots
+
+![Phishing Email Analyzer UI](screenshots/01-home.png)
+
+| High Risk (phishing detected) | Low Risk (legitimate email) |
+|---|---|
+| ![High Risk](screenshots/02-high-risk.png) | ![Low Risk](screenshots/03-low-risk.png) |
+
+<details>
+<summary>View raw header analysis</summary>
+
+![Raw details](screenshots/04-raw-details.png)
+
+</details>
+
+___
+
+
 ## Features
 
 - **SPF / DKIM / DMARC** authentication checks
